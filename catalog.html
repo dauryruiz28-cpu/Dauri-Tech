@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Catálogo dinámico de productos tecnológicos Dauri Tech."><title>Catálogo | Dauri Tech</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/styles.css"><script src="assets/js/main.js" defer></script><script src="assets/js/catalog.js" defer></script><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%2331c5b0%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-size=%2738%27 font-weight=%27700%27 text-anchor=%27middle%27 font-family=%27Arial%27 fill=%27%2310232e%27%3ED%3C/text%3E%3C/svg%3E"></head>
+<body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">D</span><span>DAURI<span class="brand-accent">TECH</span></span></a><button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">☰</button><nav id="primary-nav" class="primary-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="about.html">Nosotros</a><a class="active" href="catalog.html">Catálogo</a><a href="contact.html">Contacto</a></nav><a class="nav-cta" href="contact.html">Solicitar asesoría <span>↗</span></a></div></header>
+<main>
+<section class="page-hero catalog-hero"><div class="container page-hero-inner"><p class="eyebrow">SELECCIÓN DAURI TECH</p><h1>Encuentra tu próximo <span>dispositivo.</span></h1><p>Explora nuestra selección de tecnología. Los productos que ves a continuación se generan dinámicamente a partir de un archivo XML transformado con XSLT.</p><div class="catalog-meta"><span>22 PRODUCTOS DE DEMOSTRACIÓN</span><span>XML + XSLT 1.0</span></div></div></section>
+<section class="section-pad catalog-section"><div class="container"><div class="catalog-toolbar"><div><p class="eyebrow">CATÁLOGO DINÁMICO</p><h2>Tecnología seleccionada.</h2></div><label class="search-label" for="catalog-search">Buscar producto<input id="catalog-search" type="search" placeholder="Ej. audífonos..." autocomplete="off"></label></div><div class="filter-bar"><div class="chips" id="category-chips" role="group" aria-label="Filtrar por categoría"></div><label class="sort-label" for="catalog-sort">Ordenar por<select id="catalog-sort"><option value="">Destacados</option><option value="precio-asc">Precio: menor a mayor</option><option value="precio-desc">Precio: mayor a menor</option><option value="nombre">Nombre (A–Z)</option></select></label></div>
+<div id="catalog-status" class="catalog-status" role="status" aria-live="polite">Catálogo cargado.</div><div id="catalog-output" class="product-grid" aria-live="polite">
+<!--CATALOGO-INICIO-->
+<article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de NovaBook Air 14"><div class="product-visual"><img loading="lazy" alt="Imagen de NovaBook Air 14" src="assets/img/laptop.jpg"></div>
+<div class="product-info">
+<span class="product-category">Computadoras</span><h3>NovaBook Air 14</h3>
+<p class="product-description">Portátil ligera para estudio, trabajo y productividad diaria.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 799</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Una laptop liviana pensada para estudiantes y profesionales: arranca rápido, se carga en poco tiempo y cabe en cualquier mochila.</p>
+<ul class="extra-specs">
+<li>Procesador de 8 núcleos</li>
+<li>16 GB RAM · 512 GB SSD</li>
+<li>Pantalla de 14 pulgadas Full HD</li>
+<li>Batería de hasta 12 horas</li>
+</ul>
+<p class="extra-code">Código: NT-001</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de Pulse Buds Pro"><div class="product-visual"><img loading="lazy" alt="Imagen de Pulse Buds Pro" src="assets/img/earbuds.jpg"></div>
+<div class="product-info">
+<span class="product-category">Audio</span><h3>Pulse Buds Pro</h3>
+<p class="product-description">Audífonos inalámbricos con sonido envolvente y estuche compacto.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 69</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Audífonos inalámbricos con sonido envolvente, ideales para música, clases virtuales y entrenamientos.</p>
+<ul class="extra-specs">
+<li>Bluetooth 5.3</li>
+<li>Cancelación activa de ruido</li>
+<li>Hasta 24 h con el estuche</li>
+<li>Resistentes al sudor</li>
+</ul>
+<p class="extra-code">Código: NT-002</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de Orbit Watch S"><div class="product-visual"><img loading="lazy" alt="Imagen de Orbit Watch S" src="assets/img/watch.jpg"></div>
+<div class="product-info">
+<span class="product-category">Wearables</span><h3>Orbit Watch S</h3>
+<p class="product-description">Reloj inteligente con pantalla AMOLED y seguimiento de actividad.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 129</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Reloj inteligente que registra tu actividad diaria y te muestra las notificaciones del teléfono en la muñeca.</p>
+<ul class="extra-specs">
+<li>Pantalla AMOLED de 1.4 pulgadas</li>
+<li>Monitor de ritmo cardíaco y sueño</li>
+<li>Resistente al agua 5 ATM</li>
+<li>Batería de 7 días</li>
+</ul>
+<p class="extra-code">Código: NT-003</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de PixelView 27"><div class="product-visual"><img loading="lazy" alt="Imagen de PixelView 27" src="assets/img/monitor.jpg"></div>
+<div class="product-info">
+<span class="product-category">Monitores</span><h3>PixelView 27</h3>
+<p class="product-description">Monitor de 27 pulgadas para espacios de trabajo y entretenimiento.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 279</span><span class="product-stock">Unidades limitadas</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Monitor amplio con colores precisos, perfecto para programar, diseñar o disfrutar películas y juegos.</p>
+<ul class="extra-specs">
+<li>27 pulgadas · resolución QHD</li>
+<li>Panel IPS 75 Hz</li>
+<li>HDMI y DisplayPort</li>
+<li>Base ajustable en altura</li>
+</ul>
+<p class="extra-code">Código: NT-004</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de KeyFlow Mechanical"><div class="product-visual"><img loading="lazy" alt="Imagen de KeyFlow Mechanical" src="assets/img/keyboard.jpg"></div>
+<div class="product-info">
+<span class="product-category">Accesorios</span><h3>KeyFlow Mechanical</h3>
+<p class="product-description">Teclado mecánico compacto para escribir y jugar con comodidad.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 64</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Teclado mecánico con tacto firme y silencioso, cómodo para escribir durante horas o para jugar.</p>
+<ul class="extra-specs">
+<li>Formato compacto 75 %</li>
+<li>Switches mecánicos intercambiables</li>
+<li>Retroiluminación RGB</li>
+<li>Conexión USB-C</li>
+</ul>
+<p class="extra-code">Código: NT-005</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de NovaPhone X"><div class="product-visual"><img loading="lazy" alt="Imagen de NovaPhone X" src="assets/img/phone.jpg"></div>
+<div class="product-info">
+<span class="product-category">Celulares</span><h3>NovaPhone X</h3>
+<p class="product-description">Smartphone conceptual con cámara múltiple y pantalla de alta definición.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 549</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Smartphone conceptual con cámara múltiple y pantalla fluida de alta definición para el día a día.</p>
+<ul class="extra-specs">
+<li>Pantalla de 6.5 pulgadas 120 Hz</li>
+<li>Cámara principal de 50 MP</li>
+<li>128 GB de almacenamiento</li>
+<li>Carga rápida de 45 W</li>
+</ul>
+<p class="extra-code">Código: NT-006</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de SoundDock Mini"><div class="product-visual"><img loading="lazy" alt="Imagen de SoundDock Mini" src="assets/img/speaker.jpg"></div>
+<div class="product-info">
+<span class="product-category">Audio</span><h3>SoundDock Mini</h3>
+<p class="product-description">Altavoz portátil Bluetooth para escuchar música en cualquier lugar.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 49</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Altavoz portátil con buen volumen y bajos marcados, fácil de llevar a la playa, la casa o la escuela.</p>
+<ul class="extra-specs">
+<li>Bluetooth 5.0</li>
+<li>Hasta 12 horas de batería</li>
+<li>Resistente a salpicaduras</li>
+<li>Micrófono integrado</li>
+</ul>
+<p class="extra-code">Código: NT-007</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de VisionCam HD"><div class="product-visual"><img loading="lazy" alt="Imagen de VisionCam HD" src="assets/img/webcam.jpg"></div>
+<div class="product-info">
+<span class="product-category">Accesorios</span><h3>VisionCam HD</h3>
+<p class="product-description">Cámara web de alta definición para reuniones y clases virtuales.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 34</span><span class="product-stock">Unidades limitadas</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Cámara web nítida para videollamadas, clases virtuales y transmisiones sin complicaciones.</p>
+<ul class="extra-specs">
+<li>Resolución 1080p a 30 fps</li>
+<li>Micrófono con reducción de ruido</li>
+<li>Enfoque automático</li>
+<li>Conexión USB plug and play</li>
+</ul>
+<p class="extra-code">Código: NT-008</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de NovaBook Pro 16"><div class="product-visual"><img loading="lazy" alt="Imagen de NovaBook Pro 16" src="assets/img/laptop.jpg"></div>
+<div class="product-info">
+<span class="product-category">Computadoras</span><h3>NovaBook Pro 16</h3>
+<p class="product-description">Laptop de alto rendimiento para edición, programación y diseño.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 1,499</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Potencia profesional con pantalla amplia y teclado retroiluminado, pensada para quienes trabajan con programas exigentes.</p>
+<ul class="extra-specs">
+<li>Procesador de 12 núcleos</li>
+<li>32 GB RAM · 1 TB SSD</li>
+<li>Pantalla de 16 pulgadas 2.5K</li>
+<li>Tarjeta gráfica dedicada</li>
+</ul>
+<p class="extra-code">Código: NT-013</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de NovaBook Go 13"><div class="product-visual"><img loading="lazy" alt="Imagen de NovaBook Go 13" src="assets/img/laptop.jpg"></div>
+<div class="product-info">
+<span class="product-category">Computadoras</span><h3>NovaBook Go 13</h3>
+<p class="product-description">Laptop ultraliviana de 13 pulgadas para llevar a todas partes.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 599</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">La opción más portátil de la línea: ideal para clases, cafeterías y viajes.</p>
+<ul class="extra-specs">
+<li>Procesador de 6 núcleos</li>
+<li>8 GB RAM · 256 GB SSD</li>
+<li>Peso de 1.1 kg</li>
+<li>Batería de hasta 14 horas</li>
+</ul>
+<p class="extra-code">Código: NT-014</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de Nova Chromebook 14"><div class="product-visual"><img loading="lazy" alt="Imagen de Nova Chromebook 14" src="assets/img/laptop.jpg"></div>
+<div class="product-info">
+<span class="product-category">Computadoras</span><h3>Nova Chromebook 14</h3>
+<p class="product-description">Portátil sencilla y rápida para clases y tareas en línea.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 349</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Perfecta para estudiantes: simple, segura y con todo lo necesario para trabajar en la nube.</p>
+<ul class="extra-specs">
+<li>Pantalla de 14 pulgadas</li>
+<li>4 GB RAM · 64 GB</li>
+<li>Arranca en segundos</li>
+<li>Batería de 10 horas</li>
+</ul>
+<p class="extra-code">Código: NT-017</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de NovaPhone Lite"><div class="product-visual"><img loading="lazy" alt="Imagen de NovaPhone Lite" src="assets/img/phone.jpg"></div>
+<div class="product-info">
+<span class="product-category">Celulares</span><h3>NovaPhone Lite</h3>
+<p class="product-description">Smartphone económico con buena batería y pantalla grande.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 219</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Un teléfono confiable para el día a día a un precio accesible.</p>
+<ul class="extra-specs">
+<li>Pantalla de 6.4 pulgadas</li>
+<li>Cámara de 48 MP</li>
+<li>64 GB de almacenamiento</li>
+<li>Batería de 5000 mAh</li>
+</ul>
+<p class="extra-code">Código: NT-018</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de NovaPhone Ultra"><div class="product-visual"><img loading="lazy" alt="Imagen de NovaPhone Ultra" src="assets/img/phone.jpg"></div>
+<div class="product-info">
+<span class="product-category">Celulares</span><h3>NovaPhone Ultra</h3>
+<p class="product-description">Smartphone insignia con la mejor cámara de la línea.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 999</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Lo mejor de Dauri Tech en un teléfono: fotos nítidas, pantalla fluida y rendimiento sobresaliente.</p>
+<ul class="extra-specs">
+<li>Pantalla AMOLED de 6.8 pulgadas</li>
+<li>Cámara triple de 108 MP</li>
+<li>256 GB de almacenamiento</li>
+<li>Carga rápida de 65 W</li>
+</ul>
+<p class="extra-code">Código: NT-019</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de FlexFold Z"><div class="product-visual"><img loading="lazy" alt="Imagen de FlexFold Z" src="assets/img/phone.jpg"></div>
+<div class="product-info">
+<span class="product-category">Celulares</span><h3>FlexFold Z</h3>
+<p class="product-description">Teléfono plegable con pantalla interior de tablet.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 1,249</span><span class="product-stock">Unidades limitadas</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Se pliega para guardarlo en el bolsillo y se abre para trabajar como una pequeña tableta.</p>
+<ul class="extra-specs">
+<li>Pantalla plegable de 7.6 pulgadas</li>
+<li>Cámara dual de 50 MP</li>
+<li>256 GB de almacenamiento</li>
+<li>Carga inalámbrica</li>
+</ul>
+<p class="extra-code">Código: NT-020</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de Rugged Phone R5"><div class="product-visual"><img loading="lazy" alt="Imagen de Rugged Phone R5" src="assets/img/phone.jpg"></div>
+<div class="product-info">
+<span class="product-category">Celulares</span><h3>Rugged Phone R5</h3>
+<p class="product-description">Teléfono resistente a golpes, polvo y agua.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 349</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Hecho para el trabajo de campo, la construcción y las aventuras al aire libre.</p>
+<ul class="extra-specs">
+<li>Certificación IP68</li>
+<li>Pantalla de 6.1 pulgadas</li>
+<li>Batería de 6000 mAh</li>
+<li>Cámara de 50 MP</li>
+</ul>
+<p class="extra-code">Código: NT-021</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de Pulse Buds Sport"><div class="product-visual"><img loading="lazy" alt="Imagen de Pulse Buds Sport" src="assets/img/earbuds.jpg"></div>
+<div class="product-info">
+<span class="product-category">Audio</span><h3>Pulse Buds Sport</h3>
+<p class="product-description">Audífonos deportivos con gancho para la oreja.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 54</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">No se mueven al correr ni al entrenar, y suenan fuerte y claro.</p>
+<ul class="extra-specs">
+<li>Bluetooth 5.2</li>
+<li>Resistentes al sudor IPX5</li>
+<li>Hasta 8 h de batería</li>
+<li>Ajuste seguro</li>
+</ul>
+<p class="extra-code">Código: NT-025</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de Orbit Watch Pro"><div class="product-visual"><img loading="lazy" alt="Imagen de Orbit Watch Pro" src="assets/img/watch.jpg"></div>
+<div class="product-info">
+<span class="product-category">Wearables</span><h3>Orbit Watch Pro</h3>
+<p class="product-description">Reloj inteligente con GPS y pantalla extra brillante.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 249</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Para quienes corren, nadan o salen a explorar y quieren registrar cada ruta.</p>
+<ul class="extra-specs">
+<li>GPS integrado</li>
+<li>Pantalla AMOLED de 1.5 pulgadas</li>
+<li>Resistente al agua 5 ATM</li>
+<li>Batería de 10 días</li>
+</ul>
+<p class="extra-code">Código: NT-029</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de FitBand 7"><div class="product-visual"><img loading="lazy" alt="Imagen de FitBand 7" src="assets/img/watch.jpg"></div>
+<div class="product-info">
+<span class="product-category">Wearables</span><h3>FitBand 7</h3>
+<p class="product-description">Pulsera de actividad con monitor de sueño y pulso.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 49</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Ligera y económica, te ayuda a crear hábitos saludables.</p>
+<ul class="extra-specs">
+<li>Monitor de ritmo cardíaco</li>
+<li>Análisis de sueño</li>
+<li>Resistente al agua</li>
+<li>Batería de 14 días</li>
+</ul>
+<p class="extra-code">Código: NT-030</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de PixelView 32 Curvo"><div class="product-visual"><img loading="lazy" alt="Imagen de PixelView 32 Curvo" src="assets/img/monitor.jpg"></div>
+<div class="product-info">
+<span class="product-category">Monitores</span><h3>PixelView 32 Curvo</h3>
+<p class="product-description">Monitor curvo de 32 pulgadas para inmersión total.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 399</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Una pantalla envolvente para jugar, editar o trabajar con varias ventanas.</p>
+<ul class="extra-specs">
+<li>32 pulgadas curvo QHD</li>
+<li>Frecuencia de 144 Hz</li>
+<li>Tiempo de respuesta de 1 ms</li>
+<li>HDMI y DisplayPort</li>
+</ul>
+<p class="extra-code">Código: NT-032</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de PixelView 24 Office"><div class="product-visual"><img loading="lazy" alt="Imagen de PixelView 24 Office" src="assets/img/monitor.jpg"></div>
+<div class="product-info">
+<span class="product-category">Monitores</span><h3>PixelView 24 Office</h3>
+<p class="product-description">Monitor Full HD de 24 pulgadas para la oficina.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 159</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Económico y confiable, con cuidado especial para tus ojos.</p>
+<ul class="extra-specs">
+<li>24 pulgadas Full HD</li>
+<li>Panel IPS</li>
+<li>Filtro de luz azul</li>
+<li>Montaje VESA</li>
+</ul>
+<p class="extra-code">Código: NT-033</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de PixelView 4K Pro"><div class="product-visual"><img loading="lazy" alt="Imagen de PixelView 4K Pro" src="assets/img/monitor.jpg"></div>
+<div class="product-info">
+<span class="product-category">Monitores</span><h3>PixelView 4K Pro</h3>
+<p class="product-description">Monitor 4K de 27 pulgadas con colores calibrados.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 549</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Pensado para fotógrafos y diseñadores que necesitan colores exactos.</p>
+<ul class="extra-specs">
+<li>27 pulgadas 4K UHD</li>
+<li>99 % sRGB</li>
+<li>USB-C con carga de 65 W</li>
+<li>Base ajustable</li>
+</ul>
+<p class="extra-code">Código: NT-034</p>
+</div></article><article class="product-card" tabindex="0" role="button" aria-label="Ver detalles de KeyFlow Slim"><div class="product-visual"><img loading="lazy" alt="Imagen de KeyFlow Slim" src="assets/img/keyboard.jpg"></div>
+<div class="product-info">
+<span class="product-category">Accesorios</span><h3>KeyFlow Slim</h3>
+<p class="product-description">Teclado inalámbrico delgado y silencioso.</p>
+<div class="product-bottom">
+<span class="product-price">US$ 39</span><span class="product-stock">Disponible</span>
+</div>
+<span class="product-more">Ver detalles →</span>
+</div>
+<div class="product-extra" hidden="hidden">
+<p class="extra-detail">Cómodo para la oficina y fácil de llevar en la mochila.</p>
+<ul class="extra-specs">
+<li>Conexión Bluetooth</li>
+<li>Teclas de perfil bajo</li>
+<li>Batería de 3 meses</li>
+<li>Compatible con varios equipos</li>
+</ul>
+<p class="extra-code">Código: NT-035</p>
+</div></article>
+
+<!--CATALOGO-FIN-->
+</div>
+<p id="catalog-empty" class="notice" hidden>No se encontraron productos con ese término.</p><div class="tech-note"><span class="tech-note-icon">⌘</span><p><strong>¿Cómo funciona?</strong> El navegador solicita <code>datos.xml</code> y <code>catalogo.xsl</code>, y utiliza la API XSLTProcessor para transformar los registros XML en tarjetas HTML. Haz clic en cualquier producto para ver sus detalles.</p></div><p class="table-note">* Nombres, especificaciones y precios (en dólares estadounidenses, US$) demostrativos creados para este proyecto académico. Las imágenes son referenciales.</p></div></section>
+<dialog id="product-dialog" class="product-dialog" aria-labelledby="dialog-title">
+  <button type="button" class="dialog-close" aria-label="Cerrar detalles">✕</button>
+  <div class="dialog-body">
+    <div class="dialog-image"><img id="dialog-img" src="" alt=""></div>
+    <div class="dialog-text">
+      <span id="dialog-category" class="product-category"></span>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-detail"></p>
+      <h3>Especificaciones</h3>
+      <ul id="dialog-specs" class="extra-specs"></ul>
+      <div class="dialog-bottom"><span id="dialog-price" class="product-price"></span><span id="dialog-stock" class="product-stock"></span></div>
+      <p id="dialog-code" class="extra-code"></p>
+      <a class="btn btn-primary" href="contact.html">Solicitar información <span>→</span></a>
+    </div>
+  </div>
+</dialog>
+</main>
+<footer class="site-footer"><div class="container footer-top"><a class="brand brand-footer" href="index.html"><span class="brand-mark">D</span><span>DAURI<span class="brand-accent">TECH</span></span></a><p>Tecnología para avanzar.</p><nav aria-label="Enlaces del pie de página"><a href="index.html">Inicio</a><a href="about.html">Nosotros</a><a href="contact.html">Contacto</a></nav></div><div class="container footer-bottom"><span>© <span data-year></span> Dauri Tech. Proyecto académico.</span><span>Diseñado para conectar ideas.</span></div></footer>
+</body></html>

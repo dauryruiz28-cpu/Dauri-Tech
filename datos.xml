@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+<catalogo tienda="Dauri Tech" moneda="USD">
+  <producto id="NT-001">
+    <nombre>NovaBook Air 14</nombre>
+    <categoria>Computadoras</categoria>
+    <descripcion>Portátil ligera para estudio, trabajo y productividad diaria.</descripcion>
+    <precio>799</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/laptop.jpg</imagen>
+    <detalle>Una laptop liviana pensada para estudiantes y profesionales: arranca rápido, se carga en poco tiempo y cabe en cualquier mochila.</detalle>
+    <especificaciones>
+      <spec>Procesador de 8 núcleos</spec>
+      <spec>16 GB RAM · 512 GB SSD</spec>
+      <spec>Pantalla de 14 pulgadas Full HD</spec>
+      <spec>Batería de hasta 12 horas</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-002">
+    <nombre>Pulse Buds Pro</nombre>
+    <categoria>Audio</categoria>
+    <descripcion>Audífonos inalámbricos con sonido envolvente y estuche compacto.</descripcion>
+    <precio>69</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/earbuds.jpg</imagen>
+    <detalle>Audífonos inalámbricos con sonido envolvente, ideales para música, clases virtuales y entrenamientos.</detalle>
+    <especificaciones>
+      <spec>Bluetooth 5.3</spec>
+      <spec>Cancelación activa de ruido</spec>
+      <spec>Hasta 24 h con el estuche</spec>
+      <spec>Resistentes al sudor</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-003">
+    <nombre>Orbit Watch S</nombre>
+    <categoria>Wearables</categoria>
+    <descripcion>Reloj inteligente con pantalla AMOLED y seguimiento de actividad.</descripcion>
+    <precio>129</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/watch.jpg</imagen>
+    <detalle>Reloj inteligente que registra tu actividad diaria y te muestra las notificaciones del teléfono en la muñeca.</detalle>
+    <especificaciones>
+      <spec>Pantalla AMOLED de 1.4 pulgadas</spec>
+      <spec>Monitor de ritmo cardíaco y sueño</spec>
+      <spec>Resistente al agua 5 ATM</spec>
+      <spec>Batería de 7 días</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-004">
+    <nombre>PixelView 27</nombre>
+    <categoria>Monitores</categoria>
+    <descripcion>Monitor de 27 pulgadas para espacios de trabajo y entretenimiento.</descripcion>
+    <precio>279</precio>
+    <disponibilidad>Unidades limitadas</disponibilidad>
+    <imagen>assets/img/monitor.jpg</imagen>
+    <detalle>Monitor amplio con colores precisos, perfecto para programar, diseñar o disfrutar películas y juegos.</detalle>
+    <especificaciones>
+      <spec>27 pulgadas · resolución QHD</spec>
+      <spec>Panel IPS 75 Hz</spec>
+      <spec>HDMI y DisplayPort</spec>
+      <spec>Base ajustable en altura</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-005">
+    <nombre>KeyFlow Mechanical</nombre>
+    <categoria>Accesorios</categoria>
+    <descripcion>Teclado mecánico compacto para escribir y jugar con comodidad.</descripcion>
+    <precio>64</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/keyboard.jpg</imagen>
+    <detalle>Teclado mecánico con tacto firme y silencioso, cómodo para escribir durante horas o para jugar.</detalle>
+    <especificaciones>
+      <spec>Formato compacto 75 %</spec>
+      <spec>Switches mecánicos intercambiables</spec>
+      <spec>Retroiluminación RGB</spec>
+      <spec>Conexión USB-C</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-006">
+    <nombre>NovaPhone X</nombre>
+    <categoria>Celulares</categoria>
+    <descripcion>Smartphone conceptual con cámara múltiple y pantalla de alta definición.</descripcion>
+    <precio>549</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/phone.jpg</imagen>
+    <detalle>Smartphone conceptual con cámara múltiple y pantalla fluida de alta definición para el día a día.</detalle>
+    <especificaciones>
+      <spec>Pantalla de 6.5 pulgadas 120 Hz</spec>
+      <spec>Cámara principal de 50 MP</spec>
+      <spec>128 GB de almacenamiento</spec>
+      <spec>Carga rápida de 45 W</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-007">
+    <nombre>SoundDock Mini</nombre>
+    <categoria>Audio</categoria>
+    <descripcion>Altavoz portátil Bluetooth para escuchar música en cualquier lugar.</descripcion>
+    <precio>49</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/speaker.jpg</imagen>
+    <detalle>Altavoz portátil con buen volumen y bajos marcados, fácil de llevar a la playa, la casa o la escuela.</detalle>
+    <especificaciones>
+      <spec>Bluetooth 5.0</spec>
+      <spec>Hasta 12 horas de batería</spec>
+      <spec>Resistente a salpicaduras</spec>
+      <spec>Micrófono integrado</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-008">
+    <nombre>VisionCam HD</nombre>
+    <categoria>Accesorios</categoria>
+    <descripcion>Cámara web de alta definición para reuniones y clases virtuales.</descripcion>
+    <precio>34</precio>
+    <disponibilidad>Unidades limitadas</disponibilidad>
+    <imagen>assets/img/webcam.jpg</imagen>
+    <detalle>Cámara web nítida para videollamadas, clases virtuales y transmisiones sin complicaciones.</detalle>
+    <especificaciones>
+      <spec>Resolución 1080p a 30 fps</spec>
+      <spec>Micrófono con reducción de ruido</spec>
+      <spec>Enfoque automático</spec>
+      <spec>Conexión USB plug and play</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-013">
+    <nombre>NovaBook Pro 16</nombre>
+    <categoria>Computadoras</categoria>
+    <descripcion>Laptop de alto rendimiento para edición, programación y diseño.</descripcion>
+    <precio>1499</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/laptop.jpg</imagen>
+    <detalle>Potencia profesional con pantalla amplia y teclado retroiluminado, pensada para quienes trabajan con programas exigentes.</detalle>
+    <especificaciones>
+      <spec>Procesador de 12 núcleos</spec>
+      <spec>32 GB RAM · 1 TB SSD</spec>
+      <spec>Pantalla de 16 pulgadas 2.5K</spec>
+      <spec>Tarjeta gráfica dedicada</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-014">
+    <nombre>NovaBook Go 13</nombre>
+    <categoria>Computadoras</categoria>
+    <descripcion>Laptop ultraliviana de 13 pulgadas para llevar a todas partes.</descripcion>
+    <precio>599</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/laptop.jpg</imagen>
+    <detalle>La opción más portátil de la línea: ideal para clases, cafeterías y viajes.</detalle>
+    <especificaciones>
+      <spec>Procesador de 6 núcleos</spec>
+      <spec>8 GB RAM · 256 GB SSD</spec>
+      <spec>Peso de 1.1 kg</spec>
+      <spec>Batería de hasta 14 horas</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-017">
+    <nombre>Nova Chromebook 14</nombre>
+    <categoria>Computadoras</categoria>
+    <descripcion>Portátil sencilla y rápida para clases y tareas en línea.</descripcion>
+    <precio>349</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/laptop.jpg</imagen>
+    <detalle>Perfecta para estudiantes: simple, segura y con todo lo necesario para trabajar en la nube.</detalle>
+    <especificaciones>
+      <spec>Pantalla de 14 pulgadas</spec>
+      <spec>4 GB RAM · 64 GB</spec>
+      <spec>Arranca en segundos</spec>
+      <spec>Batería de 10 horas</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-018">
+    <nombre>NovaPhone Lite</nombre>
+    <categoria>Celulares</categoria>
+    <descripcion>Smartphone económico con buena batería y pantalla grande.</descripcion>
+    <precio>219</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/phone.jpg</imagen>
+    <detalle>Un teléfono confiable para el día a día a un precio accesible.</detalle>
+    <especificaciones>
+      <spec>Pantalla de 6.4 pulgadas</spec>
+      <spec>Cámara de 48 MP</spec>
+      <spec>64 GB de almacenamiento</spec>
+      <spec>Batería de 5000 mAh</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-019">
+    <nombre>NovaPhone Ultra</nombre>
+    <categoria>Celulares</categoria>
+    <descripcion>Smartphone insignia con la mejor cámara de la línea.</descripcion>
+    <precio>999</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/phone.jpg</imagen>
+    <detalle>Lo mejor de Dauri Tech en un teléfono: fotos nítidas, pantalla fluida y rendimiento sobresaliente.</detalle>
+    <especificaciones>
+      <spec>Pantalla AMOLED de 6.8 pulgadas</spec>
+      <spec>Cámara triple de 108 MP</spec>
+      <spec>256 GB de almacenamiento</spec>
+      <spec>Carga rápida de 65 W</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-020">
+    <nombre>FlexFold Z</nombre>
+    <categoria>Celulares</categoria>
+    <descripcion>Teléfono plegable con pantalla interior de tablet.</descripcion>
+    <precio>1249</precio>
+    <disponibilidad>Unidades limitadas</disponibilidad>
+    <imagen>assets/img/phone.jpg</imagen>
+    <detalle>Se pliega para guardarlo en el bolsillo y se abre para trabajar como una pequeña tableta.</detalle>
+    <especificaciones>
+      <spec>Pantalla plegable de 7.6 pulgadas</spec>
+      <spec>Cámara dual de 50 MP</spec>
+      <spec>256 GB de almacenamiento</spec>
+      <spec>Carga inalámbrica</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-021">
+    <nombre>Rugged Phone R5</nombre>
+    <categoria>Celulares</categoria>
+    <descripcion>Teléfono resistente a golpes, polvo y agua.</descripcion>
+    <precio>349</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/phone.jpg</imagen>
+    <detalle>Hecho para el trabajo de campo, la construcción y las aventuras al aire libre.</detalle>
+    <especificaciones>
+      <spec>Certificación IP68</spec>
+      <spec>Pantalla de 6.1 pulgadas</spec>
+      <spec>Batería de 6000 mAh</spec>
+      <spec>Cámara de 50 MP</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-025">
+    <nombre>Pulse Buds Sport</nombre>
+    <categoria>Audio</categoria>
+    <descripcion>Audífonos deportivos con gancho para la oreja.</descripcion>
+    <precio>54</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/earbuds.jpg</imagen>
+    <detalle>No se mueven al correr ni al entrenar, y suenan fuerte y claro.</detalle>
+    <especificaciones>
+      <spec>Bluetooth 5.2</spec>
+      <spec>Resistentes al sudor IPX5</spec>
+      <spec>Hasta 8 h de batería</spec>
+      <spec>Ajuste seguro</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-029">
+    <nombre>Orbit Watch Pro</nombre>
+    <categoria>Wearables</categoria>
+    <descripcion>Reloj inteligente con GPS y pantalla extra brillante.</descripcion>
+    <precio>249</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/watch.jpg</imagen>
+    <detalle>Para quienes corren, nadan o salen a explorar y quieren registrar cada ruta.</detalle>
+    <especificaciones>
+      <spec>GPS integrado</spec>
+      <spec>Pantalla AMOLED de 1.5 pulgadas</spec>
+      <spec>Resistente al agua 5 ATM</spec>
+      <spec>Batería de 10 días</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-030">
+    <nombre>FitBand 7</nombre>
+    <categoria>Wearables</categoria>
+    <descripcion>Pulsera de actividad con monitor de sueño y pulso.</descripcion>
+    <precio>49</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/watch.jpg</imagen>
+    <detalle>Ligera y económica, te ayuda a crear hábitos saludables.</detalle>
+    <especificaciones>
+      <spec>Monitor de ritmo cardíaco</spec>
+      <spec>Análisis de sueño</spec>
+      <spec>Resistente al agua</spec>
+      <spec>Batería de 14 días</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-032">
+    <nombre>PixelView 32 Curvo</nombre>
+    <categoria>Monitores</categoria>
+    <descripcion>Monitor curvo de 32 pulgadas para inmersión total.</descripcion>
+    <precio>399</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/monitor.jpg</imagen>
+    <detalle>Una pantalla envolvente para jugar, editar o trabajar con varias ventanas.</detalle>
+    <especificaciones>
+      <spec>32 pulgadas curvo QHD</spec>
+      <spec>Frecuencia de 144 Hz</spec>
+      <spec>Tiempo de respuesta de 1 ms</spec>
+      <spec>HDMI y DisplayPort</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-033">
+    <nombre>PixelView 24 Office</nombre>
+    <categoria>Monitores</categoria>
+    <descripcion>Monitor Full HD de 24 pulgadas para la oficina.</descripcion>
+    <precio>159</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/monitor.jpg</imagen>
+    <detalle>Económico y confiable, con cuidado especial para tus ojos.</detalle>
+    <especificaciones>
+      <spec>24 pulgadas Full HD</spec>
+      <spec>Panel IPS</spec>
+      <spec>Filtro de luz azul</spec>
+      <spec>Montaje VESA</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-034">
+    <nombre>PixelView 4K Pro</nombre>
+    <categoria>Monitores</categoria>
+    <descripcion>Monitor 4K de 27 pulgadas con colores calibrados.</descripcion>
+    <precio>549</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/monitor.jpg</imagen>
+    <detalle>Pensado para fotógrafos y diseñadores que necesitan colores exactos.</detalle>
+    <especificaciones>
+      <spec>27 pulgadas 4K UHD</spec>
+      <spec>99 % sRGB</spec>
+      <spec>USB-C con carga de 65 W</spec>
+      <spec>Base ajustable</spec>
+    </especificaciones>
+  </producto>
+  <producto id="NT-035">
+    <nombre>KeyFlow Slim</nombre>
+    <categoria>Accesorios</categoria>
+    <descripcion>Teclado inalámbrico delgado y silencioso.</descripcion>
+    <precio>39</precio>
+    <disponibilidad>Disponible</disponibilidad>
+    <imagen>assets/img/keyboard.jpg</imagen>
+    <detalle>Cómodo para la oficina y fácil de llevar en la mochila.</detalle>
+    <especificaciones>
+      <spec>Conexión Bluetooth</spec>
+      <spec>Teclas de perfil bajo</spec>
+      <spec>Batería de 3 meses</spec>
+      <spec>Compatible con varios equipos</spec>
+    </especificaciones>
+  </producto>
+</catalogo>

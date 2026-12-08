@@ -1,0 +1,13 @@
+<!ELEMENT catalogo (producto+)>
+<!ATTLIST catalogo tienda CDATA #REQUIRED moneda CDATA #REQUIRED>
+<!ELEMENT producto (nombre, categoria, descripcion, precio, disponibilidad, imagen, detalle, especificaciones)>
+<!ATTLIST producto id ID #REQUIRED>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT disponibilidad (#PCDATA)>
+<!ELEMENT imagen (#PCDATA)>
+<!ELEMENT detalle (#PCDATA)>
+<!ELEMENT especificaciones (spec+)>
+<!ELEMENT spec (#PCDATA)>
